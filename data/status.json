@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-11-28T20:54:54Z",
+  "run_time": "2026-11-28T22:14:52Z",
   "run_date": "2026-11-28",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -25,9 +25,9 @@
     "2026-11-27",
     "2026-11-28"
   ],
-  "open": 18698,
+  "open": 18696,
   "new_today": 9,
-  "removed_today": 236,
+  "removed_today": 238,
   "open_in_role": 439,
   "open_in_role_dallas": 45,
   "sources": [
@@ -108,7 +108,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1197,
+      "count": 1196,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2797,
+      "count": 2796,
       "error": ""
     },
     {
