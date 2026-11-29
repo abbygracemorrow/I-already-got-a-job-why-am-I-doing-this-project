@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-11-29T19:58:33Z",
+  "run_time": "2026-11-29T21:17:03Z",
   "run_date": "2026-11-29",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -26,9 +26,9 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "open": 18556,
-  "new_today": 6,
-  "removed_today": 147,
+  "open": 18546,
+  "new_today": 7,
+  "removed_today": 161,
   "open_in_role": 433,
   "open_in_role_dallas": 45,
   "sources": [
@@ -37,7 +37,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1974,
+      "count": 1973,
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1235,
+      "count": 1239,
       "error": ""
     },
     {
@@ -157,7 +157,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2796,
+      "count": 2783,
       "error": ""
     },
     {
