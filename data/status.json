@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-11-28T22:14:52Z",
-  "run_date": "2026-11-28",
+  "run_time": "2026-11-29T00:43:46Z",
+  "run_date": "2026-11-29",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
-  "days_with_success": 19,
+  "days_with_success": 20,
   "run_days": [
     "2026-11-10",
     "2026-11-11",
@@ -23,12 +23,13 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
-  "open": 18696,
-  "new_today": 9,
-  "removed_today": 238,
-  "open_in_role": 439,
+  "open": 18684,
+  "new_today": 0,
+  "removed_today": 12,
+  "open_in_role": 438,
   "open_in_role_dallas": 45,
   "sources": [
     {
@@ -52,7 +53,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1255,
+      "count": 1254,
       "error": ""
     },
     {
@@ -68,7 +69,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1058,
+      "count": 1056,
       "error": ""
     },
     {
@@ -108,7 +109,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1196,
+      "count": 1193,
       "error": ""
     },
     {
@@ -148,7 +149,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 692,
+      "count": 686,
       "error": ""
     },
     {
