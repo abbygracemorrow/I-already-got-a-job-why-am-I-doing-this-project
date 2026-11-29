@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-11-29T00:43:46Z",
+  "run_time": "2026-11-29T19:58:33Z",
   "run_date": "2026-11-29",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -26,10 +26,10 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "open": 18684,
-  "new_today": 0,
-  "removed_today": 12,
-  "open_in_role": 438,
+  "open": 18556,
+  "new_today": 6,
+  "removed_today": 147,
+  "open_in_role": 433,
   "open_in_role_dallas": 45,
   "sources": [
     {
@@ -53,7 +53,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1254,
+      "count": 1233,
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1304,
+      "count": 1235,
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1056,
+      "count": 1049,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1302,
+      "count": 1301,
       "error": ""
     },
     {
@@ -109,7 +109,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1193,
+      "count": 1176,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 970,
+      "count": 969,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 469,
+      "count": 470,
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 997,
+      "count": 991,
       "error": ""
     },
     {
@@ -149,7 +149,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 686,
+      "count": 683,
       "error": ""
     },
     {
@@ -165,7 +165,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 963,
+      "count": 959,
       "error": ""
     },
     {
