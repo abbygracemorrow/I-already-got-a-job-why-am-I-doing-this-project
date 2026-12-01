@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-01T03:51:34Z",
+  "run_time": "2026-12-01T06:05:55Z",
   "run_date": "2026-12-01",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -28,9 +28,9 @@
     "2026-11-30",
     "2026-12-01"
   ],
-  "open": 17703,
-  "new_today": 693,
-  "removed_today": 1716,
+  "open": 17558,
+  "new_today": 715,
+  "removed_today": 1886,
   "open_in_role": 421,
   "open_in_role_dallas": 44,
   "sources": [
@@ -55,7 +55,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1208,
+      "count": 1199,
       "error": ""
     },
     {
@@ -63,7 +63,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1157,
+      "count": 1090,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 865,
+      "count": 857,
       "error": ""
     },
     {
@@ -103,7 +103,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1261,
+      "count": 1259,
       "error": ""
     },
     {
@@ -111,7 +111,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1024,
+      "count": 1011,
       "error": ""
     },
     {
@@ -119,7 +119,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 861,
+      "count": 854,
       "error": ""
     },
     {
@@ -127,7 +127,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 573,
+      "count": 564,
       "error": ""
     },
     {
@@ -143,7 +143,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 879,
+      "count": 848,
       "error": ""
     },
     {
@@ -151,7 +151,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 681,
+      "count": 683,
       "error": ""
     },
     {
@@ -159,7 +159,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2682,
+      "count": 2680,
       "error": ""
     },
     {
@@ -183,7 +183,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1548,
+      "count": 1547,
       "error": ""
     },
     {
@@ -191,7 +191,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 420,
+      "count": 422,
       "error": ""
     }
   ]
