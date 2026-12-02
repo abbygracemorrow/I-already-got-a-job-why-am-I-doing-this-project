@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-02T11:47:50Z",
+  "run_time": "2026-12-02T13:16:00Z",
   "run_date": "2026-12-02",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -29,10 +29,10 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "open": 17920,
-  "new_today": 747,
-  "removed_today": 771,
-  "open_in_role": 436,
+  "open": 17940,
+  "new_today": 767,
+  "removed_today": 780,
+  "open_in_role": 438,
   "open_in_role_dallas": 43,
   "sources": [
     {
@@ -40,7 +40,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1974,
+      "count": 1975,
       "error": ""
     },
     {
@@ -56,7 +56,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1212,
+      "count": 1213,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1229,
+      "count": 1233,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 898,
+      "count": 909,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1229,
+      "count": 1221,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 574,
+      "count": 575,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 677,
+      "count": 687,
       "error": ""
     },
     {
