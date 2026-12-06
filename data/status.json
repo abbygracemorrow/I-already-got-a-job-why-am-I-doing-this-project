@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-06T21:16:21Z",
+  "run_time": "2026-12-06T22:28:45Z",
   "run_date": "2026-12-06",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -33,8 +33,8 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "open": 18216,
-  "new_today": 11,
+  "open": 18218,
+  "new_today": 13,
   "removed_today": 95,
   "open_in_role": 435,
   "open_in_role_dallas": 43,
@@ -60,7 +60,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1220,
+      "count": 1221,
       "error": ""
     },
     {
@@ -76,7 +76,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 982,
+      "count": 983,
       "error": ""
     },
     {
