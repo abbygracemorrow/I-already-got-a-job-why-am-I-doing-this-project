@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-06T01:03:44Z",
+  "run_time": "2026-12-06T19:54:34Z",
   "run_date": "2026-12-06",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -33,9 +33,9 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "open": 18282,
-  "new_today": 0,
-  "removed_today": 11,
+  "open": 18217,
+  "new_today": 8,
+  "removed_today": 90,
   "open_in_role": 435,
   "open_in_role_dallas": 43,
   "sources": [
@@ -52,7 +52,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 417,
+      "count": 413,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1229,
+      "count": 1220,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1406,
+      "count": 1371,
       "error": ""
     },
     {
@@ -76,7 +76,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 992,
+      "count": 982,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1215,
+      "count": 1213,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1187,
+      "count": 1181,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 952,
+      "count": 951,
       "error": ""
     },
     {
@@ -148,7 +148,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 935,
+      "count": 937,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 681,
+      "count": 682,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 936,
+      "count": 935,
       "error": ""
     },
     {
