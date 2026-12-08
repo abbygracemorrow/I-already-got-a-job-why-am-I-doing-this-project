@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-08T02:58:38Z",
+  "run_time": "2026-12-08T04:37:27Z",
   "run_date": "2026-12-08",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -35,9 +35,9 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "open": 18262,
-  "new_today": 698,
-  "removed_today": 846,
+  "open": 18256,
+  "new_today": 699,
+  "removed_today": 854,
   "open_in_role": 441,
   "open_in_role_dallas": 43,
   "sources": [
@@ -70,7 +70,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1376,
+      "count": 1373,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1035,
+      "count": 1032,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1167,
+      "count": 1169,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 964,
+      "count": 963,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 921,
+      "count": 920,
       "error": ""
     },
     {
