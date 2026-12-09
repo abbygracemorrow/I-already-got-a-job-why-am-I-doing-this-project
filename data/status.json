@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-09T01:27:09Z",
+  "run_time": "2026-12-09T04:10:40Z",
   "run_date": "2026-12-09",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -36,9 +36,9 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "open": 18408,
-  "new_today": 32,
-  "removed_today": 41,
+  "open": 18417,
+  "new_today": 49,
+  "removed_today": 59,
   "open_in_role": 436,
   "open_in_role_dallas": 46,
   "sources": [
@@ -47,7 +47,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1928,
+      "count": 1929,
       "error": ""
     },
     {
@@ -55,7 +55,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 404,
+      "count": 405,
       "error": ""
     },
     {
@@ -63,7 +63,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1200,
+      "count": 1201,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1429,
+      "count": 1432,
       "error": ""
     },
     {
@@ -79,7 +79,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1064,
+      "count": 1056,
       "error": ""
     },
     {
@@ -119,7 +119,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1192,
+      "count": 1198,
       "error": ""
     },
     {
@@ -127,7 +127,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 983,
+      "count": 985,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 585,
+      "count": 586,
       "error": ""
     },
     {
@@ -143,7 +143,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 494,
+      "count": 493,
       "error": ""
     },
     {
@@ -151,7 +151,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 984,
+      "count": 985,
       "error": ""
     },
     {
@@ -159,16 +159,16 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 694,
+      "count": 695,
       "error": ""
     },
     {
       "name": "jpmorgan",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
-      "ok": true,
-      "count": 2658,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
     },
     {
       "name": "goldmansachs",
