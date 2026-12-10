@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-10T05:56:38Z",
+  "run_time": "2026-12-10T08:24:05Z",
   "run_date": "2026-12-10",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -37,9 +37,9 @@
     "2026-12-09",
     "2026-12-10"
   ],
-  "open": 18488,
-  "new_today": 656,
-  "removed_today": 783,
+  "open": 18420,
+  "new_today": 666,
+  "removed_today": 870,
   "open_in_role": 432,
   "open_in_role_dallas": 43,
   "sources": [
@@ -56,7 +56,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 404,
+      "count": 406,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1203,
+      "count": 1194,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1481,
+      "count": 1456,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1050,
+      "count": 1043,
       "error": ""
     },
     {
@@ -120,7 +120,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1223,
+      "count": 1206,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 498,
+      "count": 492,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 1003,
+      "count": 1001,
       "error": ""
     },
     {
@@ -160,7 +160,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 712,
+      "count": 709,
       "error": ""
     },
     {
@@ -168,7 +168,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2655,
+      "count": 2653,
       "error": ""
     },
     {
@@ -192,7 +192,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1499,
+      "count": 1500,
       "error": ""
     },
     {
