@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-10T08:24:05Z",
-  "run_date": "2026-12-10",
+  "run_time": "2026-12-11T05:23:00Z",
+  "run_date": "2026-12-11",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
-  "days_with_success": 31,
+  "days_with_success": 32,
   "run_days": [
     "2026-11-10",
     "2026-11-11",
@@ -35,20 +35,21 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "open": 18420,
-  "new_today": 666,
-  "removed_today": 870,
-  "open_in_role": 432,
-  "open_in_role_dallas": 43,
+  "open": 18413,
+  "new_today": 566,
+  "removed_today": 758,
+  "open_in_role": 423,
+  "open_in_role_dallas": 42,
   "sources": [
     {
       "name": "bankofamerica",
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1929,
+      "count": 1931,
       "error": ""
     },
     {
@@ -56,7 +57,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 406,
+      "count": 404,
       "error": ""
     },
     {
@@ -64,7 +65,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1194,
+      "count": 1206,
       "error": ""
     },
     {
@@ -72,7 +73,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1456,
+      "count": 1458,
       "error": ""
     },
     {
@@ -80,7 +81,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1043,
+      "count": 1054,
       "error": ""
     },
     {
@@ -88,7 +89,7 @@
       "employer": "Texas Capital",
       "ats": "workday",
       "ok": true,
-      "count": 112,
+      "count": 113,
       "error": ""
     },
     {
@@ -96,7 +97,7 @@
       "employer": "Frost Bank",
       "ats": "workday",
       "ok": true,
-      "count": 186,
+      "count": 182,
       "error": ""
     },
     {
@@ -104,7 +105,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 373,
+      "count": 369,
       "error": ""
     },
     {
@@ -112,7 +113,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1181,
+      "count": 1163,
       "error": ""
     },
     {
@@ -120,7 +121,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1206,
+      "count": 1241,
       "error": ""
     },
     {
@@ -128,7 +129,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 992,
+      "count": 1004,
       "error": ""
     },
     {
@@ -136,7 +137,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 589,
+      "count": 582,
       "error": ""
     },
     {
@@ -144,7 +145,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 492,
+      "count": 496,
       "error": ""
     },
     {
@@ -152,7 +153,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 1001,
+      "count": 985,
       "error": ""
     },
     {
@@ -160,7 +161,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 709,
+      "count": 724,
       "error": ""
     },
     {
@@ -168,7 +169,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2653,
+      "count": 2622,
       "error": ""
     },
     {
@@ -176,7 +177,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 926,
+      "count": 907,
       "error": ""
     },
     {
@@ -184,7 +185,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 60,
+      "count": 58,
       "error": ""
     },
     {
@@ -192,7 +193,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1500,
+      "count": 1496,
       "error": ""
     },
     {
@@ -200,7 +201,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 412,
+      "count": 418,
       "error": ""
     }
   ]
