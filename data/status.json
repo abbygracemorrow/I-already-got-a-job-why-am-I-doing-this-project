@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-11T07:48:25Z",
+  "run_time": "2026-12-11T09:48:29Z",
   "run_date": "2026-12-11",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -38,9 +38,9 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "open": 18269,
-  "new_today": 568,
-  "removed_today": 906,
+  "open": 18233,
+  "new_today": 572,
+  "removed_today": 948,
   "open_in_role": 422,
   "open_in_role_dallas": 42,
   "sources": [
@@ -65,7 +65,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1194,
+      "count": 1193,
       "error": ""
     },
     {
@@ -73,7 +73,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1407,
+      "count": 1382,
       "error": ""
     },
     {
@@ -121,7 +121,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1209,
+      "count": 1202,
       "error": ""
     },
     {
@@ -129,7 +129,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1003,
+      "count": 1002,
       "error": ""
     },
     {
@@ -161,7 +161,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 723,
+      "count": 722,
       "error": ""
     },
     {
@@ -201,7 +201,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 416,
+      "count": 415,
       "error": ""
     }
   ]
