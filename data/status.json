@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-12T05:12:52Z",
+  "run_time": "2026-12-12T06:33:23Z",
   "run_date": "2026-12-12",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -39,9 +39,9 @@
     "2026-12-11",
     "2026-12-12"
   ],
-  "open": 18445,
-  "new_today": 525,
-  "removed_today": 503,
+  "open": 18392,
+  "new_today": 523,
+  "removed_today": 553,
   "open_in_role": 421,
   "open_in_role_dallas": 42,
   "sources": [
@@ -50,7 +50,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1929,
+      "count": 1928,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1192,
+      "count": 1186,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1479,
+      "count": 1464,
       "error": ""
     },
     {
@@ -82,7 +82,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1071,
+      "count": 1066,
       "error": ""
     },
     {
@@ -122,7 +122,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1239,
+      "count": 1224,
       "error": ""
     },
     {
@@ -146,7 +146,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 492,
+      "count": 490,
       "error": ""
     },
     {
@@ -154,7 +154,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 970,
+      "count": 964,
       "error": ""
     },
     {
@@ -170,7 +170,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2591,
+      "count": 2588,
       "error": ""
     },
     {
