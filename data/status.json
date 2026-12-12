@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-12T07:50:32Z",
+  "run_time": "2026-12-12T10:12:37Z",
   "run_date": "2026-12-12",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -39,19 +39,19 @@
     "2026-12-11",
     "2026-12-12"
   ],
-  "open": 18243,
-  "new_today": 137,
-  "removed_today": 179,
-  "open_in_role": 423,
-  "open_in_role_dallas": 43,
+  "open": 18343,
+  "new_today": 524,
+  "removed_today": 602,
+  "open_in_role": 421,
+  "open_in_role_dallas": 42,
   "sources": [
     {
       "name": "bankofamerica",
       "employer": "Bank of America",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1928,
+      "error": ""
     },
     {
       "name": "capitalone",
@@ -65,25 +65,25 @@
       "name": "citi",
       "employer": "Citi",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1186,
+      "error": ""
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1442,
+      "error": ""
     },
     {
       "name": "santander",
       "employer": "Santander US",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1066,
+      "error": ""
     },
     {
       "name": "texascapital",
@@ -97,80 +97,80 @@
       "name": "frost",
       "employer": "Frost Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 179,
+      "error": ""
     },
     {
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 380,
+      "error": ""
     },
     {
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1165,
+      "error": ""
     },
     {
       "name": "usbank",
       "employer": "U.S. Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1218,
+      "error": ""
     },
     {
       "name": "fifththird",
       "employer": "Fifth Third Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 1008,
+      "error": ""
     },
     {
       "name": "keybank",
       "employer": "KeyBank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 582,
+      "error": ""
     },
     {
       "name": "regions",
       "employer": "Regions Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 490,
+      "error": ""
     },
     {
       "name": "bmo",
       "employer": "BMO",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 958,
+      "error": ""
     },
     {
       "name": "mufg",
       "employer": "MUFG",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "count": 724,
+      "error": ""
     },
     {
       "name": "jpmorgan",
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2575,
+      "count": 2574,
       "error": ""
     },
     {

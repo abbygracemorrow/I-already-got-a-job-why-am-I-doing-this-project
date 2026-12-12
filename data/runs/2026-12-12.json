@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "run_time": "2026-12-12T07:50:32Z",
+  "run_time": "2026-12-12T10:12:37Z",
   "first_run_time": "2026-12-12T05:12:52Z",
   "sources": [
     {
@@ -8,10 +8,10 @@
       "employer": "Bank of America",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 13.1
+      "ok": true,
+      "count": 1928,
+      "error": "",
+      "seconds": 78.5
     },
     {
       "name": "capitalone",
@@ -21,37 +21,37 @@
       "ok": true,
       "count": 399,
       "error": "",
-      "seconds": 8.7
+      "seconds": 8.1
     },
     {
       "name": "citi",
       "employer": "Citi",
       "ats": "workday",
       "search": "credit",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.8
+      "ok": true,
+      "count": 1186,
+      "error": "",
+      "seconds": 68.3
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 13.1
+      "ok": true,
+      "count": 1442,
+      "error": "",
+      "seconds": 84.4
     },
     {
       "name": "santander",
       "employer": "Santander US",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 14.3
+      "ok": true,
+      "count": 1066,
+      "error": "",
+      "seconds": 119.9
     },
     {
       "name": "texascapital",
@@ -61,97 +61,97 @@
       "ok": true,
       "count": 116,
       "error": "",
-      "seconds": 3.3
+      "seconds": 3.6
     },
     {
       "name": "frost",
       "employer": "Frost Bank",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 13.0
+      "ok": true,
+      "count": 179,
+      "error": "",
+      "seconds": 7.0
     },
     {
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
       "search": "credit",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.7
+      "ok": true,
+      "count": 380,
+      "error": "",
+      "seconds": 25.8
     },
     {
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.8
+      "ok": true,
+      "count": 1165,
+      "error": "",
+      "seconds": 63.9
     },
     {
       "name": "usbank",
       "employer": "U.S. Bank",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.9
+      "ok": true,
+      "count": 1218,
+      "error": "",
+      "seconds": 74.6
     },
     {
       "name": "fifththird",
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.7
+      "ok": true,
+      "count": 1008,
+      "error": "",
+      "seconds": 48.6
     },
     {
       "name": "keybank",
       "employer": "KeyBank",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.6
+      "ok": true,
+      "count": 582,
+      "error": "",
+      "seconds": 33.9
     },
     {
       "name": "regions",
       "employer": "Regions Bank",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 12.6
+      "ok": true,
+      "count": 490,
+      "error": "",
+      "seconds": 28.7
     },
     {
       "name": "bmo",
       "employer": "BMO",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 14.0
+      "ok": true,
+      "count": 958,
+      "error": "",
+      "seconds": 70.1
     },
     {
       "name": "mufg",
       "employer": "MUFG",
       "ats": "workday",
       "search": "",
-      "ok": false,
-      "count": 0,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "seconds": 14.0
+      "ok": true,
+      "count": 724,
+      "error": "",
+      "seconds": 61.5
     },
     {
       "name": "jpmorgan",
@@ -159,9 +159,9 @@
       "ats": "oracle",
       "search": "credit",
       "ok": true,
-      "count": 2575,
+      "count": 2574,
       "error": "",
-      "seconds": 32.4
+      "seconds": 32.3
     },
     {
       "name": "goldmansachs",
@@ -181,7 +181,7 @@
       "ok": true,
       "count": 60,
       "error": "",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "carvana",
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 419,
       "error": "",
-      "seconds": 1.8
+      "seconds": 1.6
     }
   ]
 }
