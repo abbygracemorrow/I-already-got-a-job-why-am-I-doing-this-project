@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-13T03:58:18Z",
+  "run_time": "2026-12-13T05:13:13Z",
   "run_date": "2026-12-13",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -40,9 +40,9 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "open": 18304,
+  "open": 18258,
   "new_today": 10,
-  "removed_today": 56,
+  "removed_today": 102,
   "open_in_role": 421,
   "open_in_role_dallas": 42,
   "sources": [
@@ -67,7 +67,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1184,
+      "count": 1183,
       "error": ""
     },
     {
@@ -75,7 +75,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1430,
+      "count": 1405,
       "error": ""
     },
     {
@@ -83,7 +83,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1057,
+      "count": 1056,
       "error": ""
     },
     {
@@ -123,7 +123,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1215,
+      "count": 1207,
       "error": ""
     },
     {
@@ -131,7 +131,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1009,
+      "count": 1004,
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 587,
+      "count": 586,
       "error": ""
     },
     {
@@ -155,7 +155,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 956,
+      "count": 952,
       "error": ""
     },
     {
@@ -179,7 +179,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 892,
+      "count": 891,
       "error": ""
     },
     {
