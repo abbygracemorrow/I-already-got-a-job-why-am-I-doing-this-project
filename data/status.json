@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-14T05:54:00Z",
+  "run_time": "2026-12-14T08:39:18Z",
   "run_date": "2026-12-14",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -41,10 +41,10 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "open": 18086,
-  "new_today": 38,
-  "removed_today": 183,
-  "open_in_role": 416,
+  "open": 17956,
+  "new_today": 66,
+  "removed_today": 345,
+  "open_in_role": 413,
   "open_in_role_dallas": 42,
   "sources": [
     {
@@ -68,7 +68,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1181,
+      "count": 1183,
       "error": ""
     },
     {
@@ -76,7 +76,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1321,
+      "count": 1251,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1037,
+      "count": 1027,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1188,
+      "count": 1158,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1002,
+      "count": 999,
       "error": ""
     },
     {
@@ -140,7 +140,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 584,
+      "count": 585,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 934,
+      "count": 918,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2554,
+      "count": 2548,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 891,
+      "count": 892,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 419,
+      "count": 420,
       "error": ""
     }
   ]
