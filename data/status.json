@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-15T10:48:36Z",
+  "run_time": "2026-12-15T12:12:40Z",
   "run_date": "2026-12-15",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -42,10 +42,10 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "open": 18033,
-  "new_today": 676,
-  "removed_today": 877,
-  "open_in_role": 404,
+  "open": 18040,
+  "new_today": 687,
+  "removed_today": 882,
+  "open_in_role": 405,
   "open_in_role_dallas": 41,
   "sources": [
     {
@@ -77,7 +77,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1325,
+      "count": 1327,
       "error": ""
     },
     {
@@ -85,7 +85,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1054,
+      "count": 1055,
       "error": ""
     },
     {
@@ -165,7 +165,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 718,
+      "count": 720,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2532,
+      "count": 2536,
       "error": ""
     },
     {
@@ -205,7 +205,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 421,
+      "count": 419,
       "error": ""
     }
   ]
