@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-15T12:12:40Z",
+  "run_time": "2026-12-15T14:43:58Z",
   "run_date": "2026-12-15",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -42,10 +42,10 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "open": 18040,
-  "new_today": 687,
-  "removed_today": 882,
-  "open_in_role": 405,
+  "open": 18065,
+  "new_today": 774,
+  "removed_today": 961,
+  "open_in_role": 403,
   "open_in_role_dallas": 41,
   "sources": [
     {
@@ -53,7 +53,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1925,
+      "count": 1919,
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 402,
+      "count": 401,
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1172,
+      "count": 1171,
       "error": ""
     },
     {
@@ -77,7 +77,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1327,
+      "count": 1333,
       "error": ""
     },
     {
@@ -85,7 +85,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1055,
+      "count": 1066,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "employer": "Frost Bank",
       "ats": "workday",
       "ok": true,
-      "count": 185,
+      "count": 186,
       "error": ""
     },
     {
@@ -109,7 +109,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 373,
+      "count": 371,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1149,
+      "count": 1154,
       "error": ""
     },
     {
@@ -125,7 +125,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1182,
+      "count": 1183,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 992,
+      "count": 996,
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 582,
+      "count": 580,
       "error": ""
     },
     {
@@ -149,7 +149,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 495,
+      "count": 497,
       "error": ""
     },
     {
@@ -157,7 +157,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 931,
+      "count": 932,
       "error": ""
     },
     {
@@ -165,7 +165,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 720,
+      "count": 722,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2536,
+      "count": 2535,
       "error": ""
     },
     {
@@ -181,7 +181,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 908,
+      "count": 911,
       "error": ""
     },
     {
@@ -197,7 +197,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1509,
+      "count": 1512,
       "error": ""
     },
     {
@@ -205,7 +205,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 419,
+      "count": 418,
       "error": ""
     }
   ]
