@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T07:28:12Z",
+  "run_time": "2026-12-16T08:57:31Z",
   "run_date": "2026-12-16",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -43,9 +43,9 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "open": 18205,
-  "new_today": 620,
-  "removed_today": 659,
+  "open": 18185,
+  "new_today": 630,
+  "removed_today": 690,
   "open_in_role": 399,
   "open_in_role_dallas": 40,
   "sources": [
@@ -62,7 +62,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 404,
+      "count": 403,
       "error": ""
     },
     {
@@ -70,7 +70,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1174,
+      "count": 1176,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1374,
+      "count": 1358,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1201,
+      "count": 1200,
       "error": ""
     },
     {
@@ -158,7 +158,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 959,
+      "count": 956,
       "error": ""
     },
     {
@@ -166,7 +166,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 720,
+      "count": 719,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2574,
+      "count": 2578,
       "error": ""
     },
     {
@@ -182,7 +182,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 913,
+      "count": 911,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 416,
+      "count": 414,
       "error": ""
     }
   ]
