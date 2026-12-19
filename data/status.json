@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-19T19:17:04Z",
+  "run_time": "2026-12-19T22:22:54Z",
   "run_date": "2026-12-19",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -46,9 +46,9 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "open": 18508,
+  "open": 18505,
   "new_today": 417,
-  "removed_today": 475,
+  "removed_today": 478,
   "open_in_role": 406,
   "open_in_role_dallas": 35,
   "sources": [
@@ -81,7 +81,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1508,
+      "count": 1506,
       "error": ""
     },
     {
@@ -177,7 +177,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2664,
+      "count": 2663,
       "error": ""
     },
     {
