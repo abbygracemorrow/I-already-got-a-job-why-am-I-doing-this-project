@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "run_time": "2026-12-20T17:45:31Z",
+  "run_time": "2026-12-20T19:35:07Z",
   "first_run_time": "2026-12-20T16:53:30Z",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "ok": true,
       "count": 1989,
       "error": "",
-      "seconds": 83.2
+      "seconds": 74.1
     },
     {
       "name": "capitalone",
@@ -21,7 +21,7 @@
       "ok": true,
       "count": 391,
       "error": "",
-      "seconds": 10.6
+      "seconds": 8.6
     },
     {
       "name": "citi",
@@ -29,9 +29,9 @@
       "ats": "workday",
       "search": "credit",
       "ok": true,
-      "count": 1169,
+      "count": 1166,
       "error": "",
-      "seconds": 64.3
+      "seconds": 58.9
     },
     {
       "name": "wellsfargo",
@@ -39,9 +39,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1460,
+      "count": 1449,
       "error": "",
-      "seconds": 82.8
+      "seconds": 87.6
     },
     {
       "name": "santander",
@@ -49,9 +49,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1075,
+      "count": 1080,
       "error": "",
-      "seconds": 88.9
+      "seconds": 88.7
     },
     {
       "name": "texascapital",
@@ -61,7 +61,7 @@
       "ok": true,
       "count": 108,
       "error": "",
-      "seconds": 3.8
+      "seconds": 3.1
     },
     {
       "name": "frost",
@@ -71,7 +71,7 @@
       "ok": true,
       "count": 166,
       "error": "",
-      "seconds": 7.3
+      "seconds": 6.2
     },
     {
       "name": "pnc",
@@ -81,7 +81,7 @@
       "ok": true,
       "count": 367,
       "error": "",
-      "seconds": 26.5
+      "seconds": 24.5
     },
     {
       "name": "truist",
@@ -91,7 +91,7 @@
       "ok": true,
       "count": 1114,
       "error": "",
-      "seconds": 62.8
+      "seconds": 61.0
     },
     {
       "name": "usbank",
@@ -99,9 +99,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1227,
+      "count": 1225,
       "error": "",
-      "seconds": 72.9
+      "seconds": 70.7
     },
     {
       "name": "fifththird",
@@ -111,7 +111,7 @@
       "ok": true,
       "count": 991,
       "error": "",
-      "seconds": 48.0
+      "seconds": 44.5
     },
     {
       "name": "keybank",
@@ -121,7 +121,7 @@
       "ok": true,
       "count": 590,
       "error": "",
-      "seconds": 33.3
+      "seconds": 31.9
     },
     {
       "name": "regions",
@@ -131,7 +131,7 @@
       "ok": true,
       "count": 517,
       "error": "",
-      "seconds": 29.1
+      "seconds": 26.9
     },
     {
       "name": "bmo",
@@ -141,7 +141,7 @@
       "ok": true,
       "count": 986,
       "error": "",
-      "seconds": 70.5
+      "seconds": 67.7
     },
     {
       "name": "mufg",
@@ -151,7 +151,7 @@
       "ok": true,
       "count": 728,
       "error": "",
-      "seconds": 52.2
+      "seconds": 51.5
     },
     {
       "name": "jpmorgan",
@@ -161,7 +161,7 @@
       "ok": true,
       "count": 2658,
       "error": "",
-      "seconds": 29.4
+      "seconds": 32.9
     },
     {
       "name": "goldmansachs",
@@ -169,9 +169,9 @@
       "ats": "oracle",
       "search": "",
       "ok": true,
-      "count": 915,
+      "count": 914,
       "error": "",
-      "seconds": 12.0
+      "seconds": 11.5
     },
     {
       "name": "sofi",
@@ -181,7 +181,7 @@
       "ok": true,
       "count": 67,
       "error": "",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "carvana",
@@ -191,7 +191,7 @@
       "ok": true,
       "count": 1482,
       "error": "",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     {
       "name": "experian",
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 395,
       "error": "",
-      "seconds": 1.5
+      "seconds": 1.2
     }
   ]
 }
