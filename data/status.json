@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-20T16:53:30Z",
+  "run_time": "2026-12-20T17:45:31Z",
   "run_date": "2026-12-20",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -47,9 +47,9 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "open": 18396,
+  "open": 18395,
   "new_today": 13,
-  "removed_today": 124,
+  "removed_today": 125,
   "open_in_role": 406,
   "open_in_role_dallas": 35,
   "sources": [
@@ -146,7 +146,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 591,
+      "count": 590,
       "error": ""
     },
     {
