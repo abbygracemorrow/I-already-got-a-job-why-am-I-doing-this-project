@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-24T19:31:34Z",
+  "run_time": "2026-12-24T20:51:11Z",
   "run_date": "2026-12-24",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -51,10 +51,10 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "open": 18492,
-  "new_today": 198,
-  "removed_today": 338,
-  "open_in_role": 394,
+  "open": 18496,
+  "new_today": 209,
+  "removed_today": 346,
+  "open_in_role": 393,
   "open_in_role_dallas": 36,
   "sources": [
     {
@@ -62,7 +62,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1976,
+      "count": 1977,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1153,
+      "count": 1152,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1498,
+      "count": 1497,
       "error": ""
     },
     {
@@ -94,7 +94,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1129,
+      "count": 1128,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 361,
+      "count": 360,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1075,
+      "count": 1077,
       "error": ""
     },
     {
@@ -134,7 +134,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1183,
+      "count": 1188,
       "error": ""
     },
     {
@@ -142,7 +142,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1026,
+      "count": 1025,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 762,
+      "count": 763,
       "error": ""
     },
     {
