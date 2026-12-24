@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-24T20:51:11Z",
+  "run_time": "2026-12-24T23:38:46Z",
   "run_date": "2026-12-24",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -51,9 +51,9 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "open": 18496,
-  "new_today": 209,
-  "removed_today": 346,
+  "open": 18500,
+  "new_today": 215,
+  "removed_today": 353,
   "open_in_role": 393,
   "open_in_role_dallas": 36,
   "sources": [
@@ -62,7 +62,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1977,
+      "count": 1978,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1152,
+      "count": 1150,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1497,
+      "count": 1504,
       "error": ""
     },
     {
@@ -94,7 +94,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1128,
+      "count": 1125,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 360,
+      "count": 361,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1077,
+      "count": 1078,
       "error": ""
     },
     {
@@ -142,7 +142,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1025,
+      "count": 1026,
       "error": ""
     },
     {
@@ -190,7 +190,7 @@
       "employer": "Goldman Sachs",
       "ats": "oracle",
       "ok": true,
-      "count": 925,
+      "count": 923,
       "error": ""
     },
     {
