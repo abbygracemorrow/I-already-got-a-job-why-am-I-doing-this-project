@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-25T18:22:40Z",
+  "run_time": "2026-12-25T19:19:02Z",
   "run_date": "2026-12-25",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -52,9 +52,9 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "open": 18256,
+  "open": 18253,
   "new_today": 2,
-  "removed_today": 247,
+  "removed_today": 250,
   "open_in_role": 390,
   "open_in_role_dallas": 36,
   "sources": [
@@ -71,7 +71,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 388,
+      "count": 387,
       "error": ""
     },
     {
@@ -87,7 +87,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1415,
+      "count": 1414,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1158,
+      "count": 1157,
       "error": ""
     },
     {
