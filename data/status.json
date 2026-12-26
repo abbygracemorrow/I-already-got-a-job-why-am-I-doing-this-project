@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-25T23:28:57Z",
-  "run_date": "2026-12-25",
+  "run_time": "2026-12-26T17:23:40Z",
+  "run_date": "2026-12-26",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
-  "days_with_success": 46,
+  "days_with_success": 47,
   "run_days": [
     "2026-11-10",
     "2026-11-11",
@@ -50,12 +50,13 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
-  "open": 18250,
-  "new_today": 2,
-  "removed_today": 253,
-  "open_in_role": 390,
+  "open": 18119,
+  "new_today": 1,
+  "removed_today": 133,
+  "open_in_role": 389,
   "open_in_role_dallas": 36,
   "sources": [
     {
@@ -63,7 +64,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1969,
+      "count": 1968,
       "error": ""
     },
     {
@@ -71,7 +72,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 387,
+      "count": 386,
       "error": ""
     },
     {
@@ -79,7 +80,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1142,
+      "count": 1140,
       "error": ""
     },
     {
@@ -87,7 +88,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1413,
+      "count": 1342,
       "error": ""
     },
     {
@@ -95,7 +96,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1093,
+      "count": 1089,
       "error": ""
     },
     {
@@ -135,7 +136,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1157,
+      "count": 1138,
       "error": ""
     },
     {
@@ -143,7 +144,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1012,
+      "count": 1004,
       "error": ""
     },
     {
@@ -151,7 +152,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 575,
+      "count": 569,
       "error": ""
     },
     {
@@ -159,7 +160,7 @@
       "employer": "Regions Bank",
       "ats": "workday",
       "ok": true,
-      "count": 515,
+      "count": 512,
       "error": ""
     },
     {
@@ -167,7 +168,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 999,
+      "count": 983,
       "error": ""
     },
     {
