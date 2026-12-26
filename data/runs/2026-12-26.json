@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "run_time": "2026-12-26T18:04:52Z",
+  "run_time": "2026-12-26T19:42:29Z",
   "first_run_time": "2026-12-26T17:23:40Z",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "ok": true,
       "count": 1968,
       "error": "",
-      "seconds": 73.4
+      "seconds": 71.7
     },
     {
       "name": "capitalone",
@@ -21,7 +21,7 @@
       "ok": true,
       "count": 386,
       "error": "",
-      "seconds": 10.9
+      "seconds": 11.9
     },
     {
       "name": "citi",
@@ -29,9 +29,9 @@
       "ats": "workday",
       "search": "credit",
       "ok": true,
-      "count": 1140,
+      "count": 1139,
       "error": "",
-      "seconds": 62.8
+      "seconds": 64.0
     },
     {
       "name": "wellsfargo",
@@ -39,9 +39,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1342,
+      "count": 1335,
       "error": "",
-      "seconds": 74.0
+      "seconds": 72.4
     },
     {
       "name": "santander",
@@ -51,7 +51,7 @@
       "ok": true,
       "count": 1089,
       "error": "",
-      "seconds": 82.9
+      "seconds": 84.2
     },
     {
       "name": "texascapital",
@@ -81,7 +81,7 @@
       "ok": true,
       "count": 361,
       "error": "",
-      "seconds": 24.9
+      "seconds": 25.1
     },
     {
       "name": "truist",
@@ -91,7 +91,7 @@
       "ok": true,
       "count": 1071,
       "error": "",
-      "seconds": 55.5
+      "seconds": 54.6
     },
     {
       "name": "usbank",
@@ -101,7 +101,7 @@
       "ok": true,
       "count": 1138,
       "error": "",
-      "seconds": 63.4
+      "seconds": 63.2
     },
     {
       "name": "fifththird",
@@ -111,7 +111,7 @@
       "ok": true,
       "count": 1004,
       "error": "",
-      "seconds": 46.8
+      "seconds": 46.2
     },
     {
       "name": "keybank",
@@ -121,7 +121,7 @@
       "ok": true,
       "count": 569,
       "error": "",
-      "seconds": 29.8
+      "seconds": 29.9
     },
     {
       "name": "regions",
@@ -131,7 +131,7 @@
       "ok": true,
       "count": 512,
       "error": "",
-      "seconds": 26.6
+      "seconds": 26.8
     },
     {
       "name": "bmo",
@@ -141,7 +141,7 @@
       "ok": true,
       "count": 983,
       "error": "",
-      "seconds": 66.2
+      "seconds": 66.7
     },
     {
       "name": "mufg",
@@ -151,7 +151,7 @@
       "ok": true,
       "count": 759,
       "error": "",
-      "seconds": 49.5
+      "seconds": 51.5
     },
     {
       "name": "jpmorgan",
@@ -161,7 +161,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTPError: HTTP Error 302: Moved Temporarily",
-      "seconds": 12.7
+      "seconds": 12.5
     },
     {
       "name": "goldmansachs",
@@ -171,7 +171,7 @@
       "ok": true,
       "count": 921,
       "error": "",
-      "seconds": 12.1
+      "seconds": 12.5
     },
     {
       "name": "sofi",
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 367,
       "error": "",
-      "seconds": 1.8
+      "seconds": 1.3
     }
   ]
 }

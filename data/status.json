@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-26T18:04:52Z",
+  "run_time": "2026-12-26T19:42:29Z",
   "run_date": "2026-12-26",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -53,9 +53,9 @@
     "2026-12-25",
     "2026-12-26"
   ],
-  "open": 18119,
+  "open": 18111,
   "new_today": 1,
-  "removed_today": 133,
+  "removed_today": 141,
   "open_in_role": 389,
   "open_in_role_dallas": 36,
   "sources": [
@@ -80,7 +80,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1140,
+      "count": 1139,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1342,
+      "count": 1335,
       "error": ""
     },
     {
