@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-27T20:00:10Z",
+  "run_time": "2026-12-27T23:00:19Z",
   "run_date": "2026-12-27",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -55,8 +55,8 @@
     "2026-12-27"
   ],
   "open": 18038,
-  "new_today": 8,
-  "removed_today": 84,
+  "new_today": 16,
+  "removed_today": 94,
   "open_in_role": 388,
   "open_in_role_dallas": 36,
   "sources": [
@@ -81,7 +81,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1136,
+      "count": 1135,
       "error": ""
     },
     {
@@ -97,7 +97,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 1085,
+      "count": 1084,
       "error": ""
     },
     {
@@ -137,7 +137,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 1123,
+      "count": 1124,
       "error": ""
     },
     {
@@ -177,7 +177,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 757,
+      "count": 756,
       "error": ""
     },
     {
@@ -209,7 +209,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1493,
+      "count": 1495,
       "error": ""
     },
     {
