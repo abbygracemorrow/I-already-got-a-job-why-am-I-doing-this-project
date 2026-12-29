@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "run_time": "2026-12-29T20:46:51Z",
+  "run_time": "2026-12-29T21:55:40Z",
   "first_run_time": "2026-12-29T00:18:12Z",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1969,
+      "count": 1967,
       "error": "",
-      "seconds": 72.5
+      "seconds": 79.5
     },
     {
       "name": "capitalone",
@@ -21,7 +21,7 @@
       "ok": true,
       "count": 381,
       "error": "",
-      "seconds": 12.5
+      "seconds": 9.2
     },
     {
       "name": "citi",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 1121,
       "error": "",
-      "seconds": 64.9
+      "seconds": 64.2
     },
     {
       "name": "wellsfargo",
@@ -39,9 +39,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1260,
+      "count": 1273,
       "error": "",
-      "seconds": 70.4
+      "seconds": 77.6
     },
     {
       "name": "santander",
@@ -49,9 +49,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1109,
+      "count": 1106,
       "error": "",
-      "seconds": 83.0
+      "seconds": 88.2
     },
     {
       "name": "texascapital",
@@ -61,7 +61,7 @@
       "ok": true,
       "count": 95,
       "error": "",
-      "seconds": 3.6
+      "seconds": 2.8
     },
     {
       "name": "frost",
@@ -69,9 +69,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 172,
+      "count": 171,
       "error": "",
-      "seconds": 7.2
+      "seconds": 7.0
     },
     {
       "name": "pnc",
@@ -79,9 +79,9 @@
       "ats": "workday",
       "search": "credit",
       "ok": true,
-      "count": 363,
+      "count": 362,
       "error": "",
-      "seconds": 24.7
+      "seconds": 24.3
     },
     {
       "name": "truist",
@@ -89,9 +89,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1036,
+      "count": 1034,
       "error": "",
-      "seconds": 54.1
+      "seconds": 57.0
     },
     {
       "name": "usbank",
@@ -99,9 +99,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1110,
+      "count": 1113,
       "error": "",
-      "seconds": 62.9
+      "seconds": 67.3
     },
     {
       "name": "fifththird",
@@ -109,9 +109,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 969,
+      "count": 971,
       "error": "",
-      "seconds": 44.2
+      "seconds": 42.6
     },
     {
       "name": "keybank",
@@ -119,9 +119,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 561,
+      "count": 560,
       "error": "",
-      "seconds": 31.0
+      "seconds": 29.0
     },
     {
       "name": "regions",
@@ -131,7 +131,7 @@
       "ok": true,
       "count": 521,
       "error": "",
-      "seconds": 28.1
+      "seconds": 28.0
     },
     {
       "name": "bmo",
@@ -139,9 +139,9 @@
       "ats": "workday",
       "search": "",
       "ok": true,
-      "count": 1024,
+      "count": 1026,
       "error": "",
-      "seconds": 68.5
+      "seconds": 72.6
     },
     {
       "name": "mufg",
@@ -151,7 +151,7 @@
       "ok": true,
       "count": 753,
       "error": "",
-      "seconds": 49.0
+      "seconds": 55.0
     },
     {
       "name": "jpmorgan",
@@ -159,9 +159,9 @@
       "ats": "oracle",
       "search": "credit",
       "ok": true,
-      "count": 2662,
+      "count": 2663,
       "error": "",
-      "seconds": 35.1
+      "seconds": 33.8
     },
     {
       "name": "goldmansachs",
@@ -171,7 +171,7 @@
       "ok": true,
       "count": 928,
       "error": "",
-      "seconds": 12.2
+      "seconds": 12.1
     },
     {
       "name": "sofi",
@@ -181,7 +181,7 @@
       "ok": true,
       "count": 77,
       "error": "",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "carvana",
@@ -189,7 +189,7 @@
       "ats": "greenhouse",
       "search": "",
       "ok": true,
-      "count": 1449,
+      "count": 1448,
       "error": "",
       "seconds": 0.3
     },
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 365,
       "error": "",
-      "seconds": 1.0
+      "seconds": 1.2
     }
   ]
 }
