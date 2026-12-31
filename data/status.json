@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-31T19:33:19Z",
+  "run_time": "2026-12-31T20:32:03Z",
   "run_date": "2026-12-31",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -58,9 +58,9 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "open": 16872,
-  "new_today": 171,
-  "removed_today": 1153,
+  "open": 16879,
+  "new_today": 181,
+  "removed_today": 1159,
   "open_in_role": 358,
   "open_in_role_dallas": 33,
   "sources": [
@@ -93,7 +93,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1136,
+      "count": 1140,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1020,
+      "count": 1019,
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 996,
+      "count": 995,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 904,
+      "count": 907,
       "error": ""
     },
     {
@@ -189,7 +189,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2613,
+      "count": 2612,
       "error": ""
     },
     {
@@ -213,7 +213,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1445,
+      "count": 1448,
       "error": ""
     },
     {
