@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-31T20:32:03Z",
+  "run_time": "2026-12-31T21:31:50Z",
   "run_date": "2026-12-31",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -58,10 +58,10 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "open": 16879,
-  "new_today": 181,
-  "removed_today": 1159,
-  "open_in_role": 358,
+  "open": 16896,
+  "new_today": 195,
+  "removed_today": 1162,
+  "open_in_role": 359,
   "open_in_role_dallas": 33,
   "sources": [
     {
@@ -93,7 +93,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1140,
+      "count": 1144,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 845,
+      "count": 846,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "employer": "Frost Bank",
       "ats": "workday",
       "ok": true,
-      "count": 169,
+      "count": 170,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1019,
+      "count": 1021,
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 995,
+      "count": 997,
       "error": ""
     },
     {
@@ -149,7 +149,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 725,
+      "count": 726,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 907,
+      "count": 909,
       "error": ""
     },
     {
@@ -189,7 +189,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2612,
+      "count": 2613,
       "error": ""
     },
     {
@@ -213,7 +213,7 @@
       "employer": "Carvana",
       "ats": "greenhouse",
       "ok": true,
-      "count": 1448,
+      "count": 1451,
       "error": ""
     },
     {
