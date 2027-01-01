@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-31T21:31:50Z",
-  "run_date": "2026-12-31",
+  "run_time": "2027-01-01T00:50:13Z",
+  "run_date": "2027-01-01",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
-  "days_with_success": 52,
+  "days_with_success": 53,
   "run_days": [
     "2026-11-10",
     "2026-11-11",
@@ -56,12 +56,13 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "open": 16896,
-  "new_today": 195,
-  "removed_today": 1162,
-  "open_in_role": 359,
+  "open": 16904,
+  "new_today": 14,
+  "removed_today": 25,
+  "open_in_role": 360,
   "open_in_role_dallas": 33,
   "sources": [
     {
@@ -69,7 +70,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1944,
+      "count": 1943,
       "error": ""
     },
     {
@@ -85,7 +86,7 @@
       "employer": "Citi",
       "ats": "workday",
       "ok": true,
-      "count": 1086,
+      "count": 1079,
       "error": ""
     },
     {
@@ -93,7 +94,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1144,
+      "count": 1145,
       "error": ""
     },
     {
@@ -101,7 +102,7 @@
       "employer": "Santander US",
       "ats": "workday",
       "ok": true,
-      "count": 846,
+      "count": 848,
       "error": ""
     },
     {
@@ -133,7 +134,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1021,
+      "count": 1022,
       "error": ""
     },
     {
@@ -141,7 +142,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 997,
+      "count": 999,
       "error": ""
     },
     {
@@ -149,7 +150,7 @@
       "employer": "Fifth Third Bank",
       "ats": "workday",
       "ok": true,
-      "count": 726,
+      "count": 730,
       "error": ""
     },
     {
@@ -173,7 +174,7 @@
       "employer": "BMO",
       "ats": "workday",
       "ok": true,
-      "count": 909,
+      "count": 917,
       "error": ""
     },
     {
@@ -181,7 +182,7 @@
       "employer": "MUFG",
       "ats": "workday",
       "ok": true,
-      "count": 740,
+      "count": 738,
       "error": ""
     },
     {
