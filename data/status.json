@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T20:52:20Z",
+  "run_time": "2027-01-01T21:49:56Z",
   "run_date": "2027-01-01",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -59,9 +59,9 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "open": 16783,
+  "open": 16779,
   "new_today": 125,
-  "removed_today": 266,
+  "removed_today": 270,
   "open_in_role": 357,
   "open_in_role_dallas": 33,
   "sources": [
@@ -70,7 +70,7 @@
       "employer": "Bank of America",
       "ats": "workday",
       "ok": true,
-      "count": 1938,
+      "count": 1936,
       "error": ""
     },
     {
@@ -142,7 +142,7 @@
       "employer": "U.S. Bank",
       "ats": "workday",
       "ok": true,
-      "count": 973,
+      "count": 972,
       "error": ""
     },
     {
@@ -158,7 +158,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 534,
+      "count": 533,
       "error": ""
     },
     {
