@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T19:29:34Z",
+  "run_time": "2027-01-01T20:52:20Z",
   "run_date": "2027-01-01",
   "first_run_date": "2026-11-10",
   "watching_since": "2026-11-10T00:39:12Z",
@@ -59,9 +59,9 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "open": 16782,
+  "open": 16783,
   "new_today": 125,
-  "removed_today": 267,
+  "removed_today": 266,
   "open_in_role": 357,
   "open_in_role_dallas": 33,
   "sources": [
@@ -190,7 +190,7 @@
       "employer": "JPMorgan Chase",
       "ats": "oracle",
       "ok": true,
-      "count": 2604,
+      "count": 2605,
       "error": ""
     },
     {
